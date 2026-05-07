@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .box {
+            width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .row {
+            margin: 10px 0;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 200px;
+            padding: 5px;
+        }
+
+        .dob select {
+            width: 65px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <div class="row">
+            <label>Name:</label>
+            <input type="text" required>
+        </div>
+
+        <div class="row">
+            <label>Password:</label>
+            <input type="password" required>
+        </div>
+
+        <div class="row">
+            <label>Email:</label>
+            <input type="email" required>
+        </div>
+
+        <div class="row">
+            <label>Phone:</label>
+            <input type="text" maxlength="10" required>
+        </div>
+
+        <div class="row">
+            <label>Gender:</label>
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g"> Female
+        </div>
+
+        <div class="row dob">
+            <label>DOB:</label>
+
+            <!-- Day -->
+            <select>
+                <option>Day</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+                <option>13</option>
+                <option>14</option>
+                <option>15</option>
+                <option>16</option>
+                <option>17</option>
+                <option>18</option>
+                <option>19</option>
+                <option>20</option>
+                <option>21</option>
+                <option>22</option>
+                <option>23</option>
+                <option>24</option>
+                <option>25</option>
+                <option>26</option>
+                <option>27</option>
+                <option>28</option>
+                <option>29</option>
+                <option>30</option>
+                <option>31</option>
+            </select>
+
+            <!-- Month -->
+            <select>
+                <option>Month</option>
+                <option>Jan</option>
+                <option>Feb</option>
+                <option>Mar</option>
+                <option>Apr</option>
+                <option>May</option>
+                <option>Jun</option>
+                <option>Jul</option>
+                <option>Aug</option>
+                <option>Sep</option>
+                <option>Oct</option>
+                <option>Nov</option>
+                <option>Dec</option>
+            </select>
+
+            <!-- Year -->
+            <select>
+                <option>Year</option>
+                <option>2000</option>
+                <option>2001</option>
+                <option>2002</option>
+                <option>2003</option>
+                <option>2004</option>
+                <option>2005</option>
+                <option>2006</option>
+                <option>2007</option>
+                <option>2008</option>
+                <option>2009</option>
+                <option>2010</option>
+                <option>2011</option>
+                <option>2012</option>
+                <option>2013</option>
+                <option>2014</option>
+                <option>2015</option>
+                <option>2016</option>
+                <option>2017</option>
+                <option>2018</option>
+                <option>2019</option>
+                <option>2020</option>
+                <option>2021</option>
+                <option>2022</option>
+                <option>2023</option>
+                <option>2024</option>
+                <option>2025</option>
+                <option>2026</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Languages:</label>
+            <input type="checkbox"> English
+            <input type="checkbox"> Hindi
+            <input type="checkbox"> Marathi
+        </div>
+
+        <div class="row">
+            <label>Address:</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <div class="row" style="text-align:center;">
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

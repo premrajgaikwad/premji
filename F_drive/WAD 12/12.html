@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hyperlinks Demo</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Fixed Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #eee;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            height: 100vh;
+            padding: 80px 30px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 8px;
+            border: 1px solid #000;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION (between sections/pages) -->
+<div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Home Page</h2>
+    <p>This is Home section.</p>
+
+    <!-- within-page navigation -->
+    <a class="btn" href="#about">Go to About</a>
+    <a class="btn" href="#contact">Go to Contact</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Page</h2>
+    <p>This is About section.</p>
+
+    <!-- within-page navigation -->
+    <a class="btn" href="#home">Go to Home</a>
+    <a class="btn" href="#contact">Go to Contact</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Page</h2>
+    <p>This is Contact section.</p>
+
+    <!-- within-page navigation -->
+    <a class="btn" href="#home">Go to Home</a>
+    <a class="btn" href="#about">Go to About</a>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration Form</title>
+    <link rel="stylesheet" href="10.css">
+</head>
+
+<body>
+
+<div class="box">
+<h2>Registration Form</h2>
+    
+
+    <form onsubmit="return validateForm()">
+
+        <!-- Name -->
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <!-- Password -->
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <!-- Email -->
+        <label>Email</label>
+        <input type="text" id="email" required>
+        <span id="emailError" class="error"></span>
+
+        <!-- Phone -->
+        <label>Phone</label>
+        <div class="row">
+            <select id="code">
+                <option>+91</option>
+                <option>+1</option>
+                <option>+44</option>
+            </select>
+
+            <input type="text" id="phone" placeholder="10 digit number" maxlength="10">
+        </div>
+        <span id="phoneError" class="error"></span>
+
+        <!-- Sex -->
+        <label>Gender</label>
+        <input type="radio" name="sex"> Male
+        <input type="radio" name="sex"> Female
+
+        <!-- DOB -->
+        <label>Date of Birth</label>
+        <div class="row">
+            <select id="day"></select>
+            <select id="month"></select>
+            <select id="year"></select>
+        </div>
+
+        <!-- Languages -->
+        <label>Languages Known</label>
+        <input type="checkbox"> English
+        <input type="checkbox"> Marathi
+        <input type="checkbox"> Hindi
+        <input type="checkbox"> Tamil
+
+        <!-- Address -->
+        <label>Address</label>
+        <textarea rows="3"></textarea>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+<script src="10.js"></script>
+
+</body>
+</html>

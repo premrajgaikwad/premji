@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login Validation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f2f2;
+        }
+
+        .box {
+            background: white;
+            width: 350px;
+            margin: 100px auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 8px 15px;
+        }
+
+        .error {
+            color: red;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>User Login</h2>
+
+    <!-- Login Form -->
+    <form onsubmit="return validateLogin()">
+
+        <!-- Username -->
+        <input type="text" id="username" placeholder="Enter Username"><br>
+        <span id="uError" class="error"></span><br>
+
+        <!-- Password -->
+        <input type="password" id="password" placeholder="Enter Password"><br>
+        <span id="pError" class="error"></span><br>
+
+        <!-- Submit -->
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+<!-- External JavaScript file -->
+<script src="13.js"></script>
+
+</body>
+</html>

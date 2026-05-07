@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="77.css">
+
+    <script>
+        function validateLogin() {
+
+            var user = document.getElementById("username").value;
+            var pass = document.getElementById("password").value;
+
+            // username: uppercase, lowercase, number, special char, min 8
+            var userPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/;
+
+            // password: uppercase, special char, min 8
+            var passPattern = /^(?=.*[A-Z])(?=.*[\W_]).{8,}$/;
+
+            if (!userPattern.test(user)) {
+                alert("Invalid Username");
+                return false;
+            }
+
+            if (!passPattern.test(pass)) {
+                alert("Invalid Password");
+                return false;
+            }
+
+            alert("Login Successful");
+            return true;
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Login Page</h2>
+
+    <form onsubmit="return validateLogin()">
+
+        <input type="text" id="username" placeholder="Username"><br>
+
+        <input type="password" id="password" placeholder="Password"><br><br>
+
+        <input type="submit" value="Login">
+
+    </form>
+</div>
+
+</body>
+</html>

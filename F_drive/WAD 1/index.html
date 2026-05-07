@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 200px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            padding: 15px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            padding: 10px;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+
+        .sidebar ul li:hover {
+            background: #34495e;
+        }
+
+        /* Main */
+        .main {
+            flex: 1;
+            padding: 15px;
+        }
+
+        .header {
+            background: #3498db;
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            flex: 1 1 180px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            background: #ecf0f1;
+        }
+
+        /* Options Section */
+        .options {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .option-box {
+            background: white;
+            padding: 15px;
+            flex: 1 1 200px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .option-box:hover {
+            background: #dfe6e9;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                height: auto;
+                width: 100%;
+            }
+
+            .cards, .options {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li>Home</li>
+            <li>Students</li>
+            <li>Courses</li>
+            <li>Exams</li>
+            <li>Results</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <div class="header">
+            <h2>Admin Panel</h2>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">Students: 200</div>
+            <div class="card">Courses: 10</div>
+            <div class="card">Exams: 5</div>
+            <div class="card">Results Declared</div>
+        </div>
+
+        <!-- Extra Options -->
+        <div class="options">
+            <div class="option-box">Add Student</div>
+            <div class="option-box">Manage Courses</div>
+            <div class="option-box">Upload Results</div>
+            <div class="option-box">View Reports</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
